@@ -81,7 +81,7 @@ export default function App() {
 
       <header className="pointer-events-none absolute left-4 top-4 z-10 rounded-2xl bg-[#f6f1e9]/90 px-4 py-3 backdrop-blur-sm sm:left-6 sm:top-6">
         <h1 className="text-[13px] font-semibold tracking-[0.32em] text-stone-800">SHOPNASGFX</h1>
-        <p className="mt-1 text-[12px] text-stone-500">Logo work by Nasirr Mayo</p>
+        <p className="mt-1 text-[12px] text-stone-500">Logo work by Nasirr Mayo — 2017 roots, 2027 system</p>
       </header>
 
       <AnimatePresence>
