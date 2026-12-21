@@ -84,6 +84,15 @@ export default function App() {
         <p className="mt-1 text-[12px] text-stone-500">Logo work by Nasirr Mayo — 2017 roots, 2027 system</p>
       </header>
 
+      <a
+        href="https://www.instagram.com/shopnasgfx/"
+        target="_blank"
+        rel="noreferrer"
+        className="absolute bottom-5 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap rounded-full bg-stone-900 px-5 py-2.5 text-[13px] font-medium tracking-wide text-[#f6f1e9] shadow-[0_10px_30px_-10px_rgba(60,45,30,0.55)] transition-transform hover:scale-[1.03] focus:outline-none focus-visible:ring-2 focus-visible:ring-stone-400"
+      >
+        Now booking 2027 — DM @shopnasgfx
+      </a>
+
       <AnimatePresence>
         {selected && (
           <motion.div
@@ -113,7 +122,15 @@ export default function App() {
                 <Field label="Year" value={selected.year} />
                 <Field label="Design notes" value={selected.designNotes} />
               </dl>
-              <div className="flex justify-end px-6 pb-6">
+              <div className="flex items-center justify-between px-6 pb-6">
+                <a
+                  href="https://www.instagram.com/shopnasgfx/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="rounded-full bg-stone-900 px-4 py-1.5 text-[13px] font-medium text-[#f6f1e9] hover:bg-stone-700"
+                >
+                  Want one like this? DM “2027”
+                </a>
                 <button
                   type="button"
                   onClick={() => setSelected(null)}
