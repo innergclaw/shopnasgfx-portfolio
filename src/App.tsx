@@ -85,7 +85,7 @@ export default function App() {
       </header>
 
       <a
-        href="https://www.instagram.com/shopnasgfx/"
+        href="https://ig.me/m/shopnasgfx"
         target="_blank"
         rel="noreferrer"
         className="absolute bottom-5 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap rounded-full bg-stone-900 px-5 py-2.5 text-[13px] font-medium tracking-wide text-[#f6f1e9] shadow-[0_10px_30px_-10px_rgba(60,45,30,0.55)] transition-transform hover:scale-[1.03] focus:outline-none focus-visible:ring-2 focus-visible:ring-stone-400"
@@ -124,7 +124,7 @@ export default function App() {
               </dl>
               <div className="flex items-center justify-between px-6 pb-6">
                 <a
-                  href="https://www.instagram.com/shopnasgfx/"
+                  href="https://ig.me/m/shopnasgfx"
                   target="_blank"
                   rel="noreferrer"
                   className="rounded-full bg-stone-900 px-4 py-1.5 text-[13px] font-medium text-[#f6f1e9] hover:bg-stone-700"
